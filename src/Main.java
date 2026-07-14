@@ -15,9 +15,6 @@ class BankAccount{
     public int setpin(){
         return pin;
     }
-    public void setpin(int pin){
-        this.pin = pin;
-    }
     public double setterBal(){
         return balance;
     }
@@ -59,6 +56,5 @@ public class Main {
         bk.deposit(2000);
         bk.withdraw(1000);
         bk.checkbalance();
-        bk.epin(124);
     }
 }
